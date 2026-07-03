@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Akka.Streams" Version="1.5.69" />
+    <PackageVersion Include="Akka.Streams" Version="1.5.70" />
     <PackageVersion Include="Akka.TestKit.Xunit" Version="1.5.69" />
     <PackageVersion Include="Azure.Storage.Blobs" Version="12.24.0" />
     <PackageVersion Include="Testcontainers" Version="4.4.0" />
